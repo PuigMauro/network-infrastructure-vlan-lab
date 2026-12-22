@@ -26,8 +26,6 @@ Devices: 1 Cisco 2911 router, 2 Cisco 2960-24TT switches, 5 PCs.
          ADMIN1  ADMIN2    IT1                       IT2    GUEST1
 ```
 
-![Network topology](screenshots/network-topology.png)
-
 ## IP Addressing and VLANs
 
 | VLAN | Name | Network | Gateway | Devices (port) |
@@ -149,16 +147,6 @@ The ACL is applied inbound on G0/0.30, so Guest traffic is filtered as soon as i
 | IT-PC01 | Ping GUEST-PC01 | Success | Successful |
 
 Verification commands: `show vlan brief`, `show interfaces trunk`, `show ip interface brief`, `show ip dhcp binding`, and `show ip access-lists` (match counters confirm which ACL rules were hit).
-
-### Evidence
-
-Trunk carrying VLANs 10, 20, and 30:
-
-![Trunk verification](screenshots/trunk-verification.png)
-
-ACL match counters increasing as traffic is tested:
-
-![ACL match counters](screenshots/acl-matches.png)
 
 ## Troubleshooting
 
